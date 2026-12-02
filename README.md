@@ -1,4 +1,4 @@
-## Hey, I'm Mateusz 👋
+## Hey, I'm Mateusz
 
 Thanks for stopping by! I'm a software engineer based in Poland.
 
@@ -8,8 +8,8 @@ I write about software engineering on my [blog](https://sikora.software/blog) an
 
 ### Projects
 
-- 🌐 **[sikora.software](https://sikora.software)**: my personal site with projects, technical writing, and notes on software architecture.
-- 🎨 **[uicolor.dev](https://uicolor.dev)**: generate a complete UI color system in OKLCH from a single color, with tonal scales, light and dark roles, WCAG contrast scores, and export to CSS or Tailwind.
+- **[sikora.software](https://sikora.software)**: my personal site with projects, technical writing, and notes on software architecture.
+- **[uicolor.dev](https://uicolor.dev)**: generate a complete UI color system in OKLCH from a single color, with tonal scales, light and dark roles, WCAG contrast scores, and export to CSS or Tailwind.
 
 ---
 
@@ -34,18 +34,10 @@ I write about software engineering on my [blog](https://sikora.software/blog) an
 ### Get In Touch
 
 <p>
-  <a href="https://sikora.software" target="_blank">
-    <img alt="Website" src="https://img.shields.io/badge/sikora.software-0d1117?style=flat-square&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://sikora.software/blog" target="_blank">
-    <img alt="Blog" src="https://img.shields.io/badge/Blog-0d1117?style=flat-square&logo=hashnode&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/sikora-software" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://x.com/sikora_software" target="_blank">
-    <img alt="X" src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" />
-  </a>
+  <a href="https://sikora.software" target="_blank"><img alt="Website" src="https://img.shields.io/badge/sikora.software-0d1117?style=flat-square&logo=google-chrome&logoColor=white" /></a>
+  <a href="https://sikora.software/blog" target="_blank"><img alt="Blog" src="https://img.shields.io/badge/Blog-0d1117?style=flat-square&logo=hashnode&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/sikora-software" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/sikora_software" target="_blank"><img alt="X" src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
 </p>
 
 ---
