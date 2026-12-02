@@ -1,4 +1,4 @@
-## Hey, I'm Mateusz
+## Hey, I'm Mateusz 👋
 
 Thanks for stopping by! I'm a software engineer based in Poland.
 
